@@ -29,7 +29,7 @@ Page {
 
     FolderListModel {
         id: fileModel
-        folder: path ? path : _fm.getHome() // "/home/nemo/Video"
+        folder: path ? path : _fm.getHome()
         showDirsFirst: true
         showDotAndDotDot: false
         showOnlyReadable: true

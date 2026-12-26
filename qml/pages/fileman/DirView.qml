@@ -21,7 +21,7 @@ Page {
     }
 
     property string home: _fm.getHome()
-    property string root: "/home/nemo/Videos" // A sane default here for Videos
+    property string root: home + "/Videos" // A sane default here for Videos
 
     function reloadList() {
         dirList.state = "load"
